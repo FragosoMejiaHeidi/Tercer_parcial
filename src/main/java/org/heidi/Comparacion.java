@@ -14,7 +14,7 @@ public class Comparacion {
         }
         else{
             System.out.println("Los nombres son diferentes");
-            System.out.println("Prueba de cambio ");
+            System.out.println("Prueba d ");
         }
 
     }
